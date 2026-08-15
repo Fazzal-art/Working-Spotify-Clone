@@ -1,0 +1,159 @@
+main{
+    padding-top: 8vh;
+    background-color: black;
+    color: white;
+}
+.left{
+    width: 25%;
+    background-color: #121212;
+    min-height: 89.8vh;
+    margin: 0.4rem;
+    border-radius: 0.4rem;
+    overflow: hidden;
+}
+.close{
+    display: none;
+}
+.heading-of-playlists{
+    justify-content: space-between;
+}
+.left-h2-library{
+    font-size: 0.8rem;
+    padding: 10px;
+}
+.left-plus-svg{
+    height: 15px;
+    padding: 10px;
+}
+.left-plus-svg:hover{
+    cursor: pointer;
+}
+.left-playlist-and-podcasts{
+    height: 50vh;
+    overflow: hidden;
+    position: relative;
+    transition: overflow 3s linear 0s;
+}
+.left-playlist-and-podcasts:hover{
+    overflow-y: auto;
+}
+
+.playlists{
+    margin: 1.7rem 0.7rem 1.7rem 0.3rem;
+    background-color:rgb(33, 32, 32);
+    border-radius: 0.4rem;
+    height: 19vh;
+    width: 23vw;
+}
+.create-playlist{
+    font-size: 0.7rem;
+}
+.create-playlist>*{
+    padding: 10px 0 10px 15px;
+}
+#main-left-div-create-playlist-button{
+    padding-left: 0;
+    margin-left: 12px;
+    margin-top: 5px;
+    font-size: 11px;
+    width: 7rem;
+    height: 1.8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    filter: blur(0.5px);
+    animation: none;
+    transition: width 0.1s linear 0s, 
+                height 0.1s linear 0s,
+                background-color 0.1s linear 0s;
+}
+#main-left-div-create-playlist-button:hover{
+    width: 7.3rem;
+    height: 1.9rem;
+    background-color: rgba(245, 245, 245, 0.973);
+}
+.podcast-parent{
+    margin: 1.7rem 0.7rem 1.7rem 0.3rem;
+    background-color:rgb(33, 32, 32);
+    height: 19vh;
+    border-radius: 0.4rem;
+    width: 23vw;
+}
+.podcast{
+    font-size: 0.7rem;
+}
+.podcast>*{
+    padding: 10px 0 10px 15px;
+}
+#main-left-div-browse-podcast-button{
+    padding-left: 0;
+    margin-left: 12px;
+    margin-top: 5px;
+    margin-bottom: 7px;
+    font-size: 11px;
+    width: 7rem;
+    height: 1.8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    filter: blur(0.5px);
+    animation: none;
+    transition: width 12ms linear 0s, 
+                height 12ms linear 0s,
+                background-color 12ms linear 0s;
+}
+#main-left-div-browse-podcast-button:hover{
+    width: 7.3rem;
+    height: 1.9rem;
+    background-color: rgba(245, 245, 245, 0.973);
+}
+.playlists, .podcast-parent{
+    align-content: center;
+}
+
+
+.main-left-div-footer{
+    margin-top: 7vh;
+}
+.main-left-div-footer a{
+    text-decoration: none;
+    color: #aeaeae;
+    font-size: 0.6rem;
+    margin: 10px;
+}
+.main-left-div-footer-middle-links{
+    margin: 0.4rem 0;
+}
+.main-left-div-footer-cookies-div a{
+    color: white;
+}
+.main-left-div-footer-cookies-div a:hover{
+    text-decoration: underline;
+}
+.main-left-div-footer-language-button-div{
+    margin: 5vh 0 0 1vw;
+}
+.main-left-div-footer-language-button{
+    background-color: rgb(12, 12, 12);
+    border: 1px solid grey;
+    border-radius: 4rem;
+    width: 7vw;
+    height: 4vh;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    filter: blur(0.5px);
+    transition: transform 80ms linear 0s,
+                border 80ms linear 0s;
+}
+.main-left-div-footer-language-button:hover{
+    transform: scale(1.06);
+    border: 1px solid white;
+}
+.left-div-footer-world-icon{
+    height: 14px;
+    padding: 5px 5px 5px 0;
+}
+

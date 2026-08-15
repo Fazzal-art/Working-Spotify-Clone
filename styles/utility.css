@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+html,body{
+    overflow: hidden;
+}
+body{
+    font-family: "Roboto", sans-serif;
+}
+.border{
+    border: 2px solid red;
+    margin: 3px;
+}
+.flex{
+    display: flex;
+}
+.justify-center{
+    justify-content: center;
+}
+.align-center{
+    align-items: center;
+}
+.invert{
+    filter: invert(1);
+}
+button{
+    cursor: pointer;
+}
+@keyframes hover-translate {
+    to{
+        font-size: 15px;
+        color: rgb(255, 255, 255);
+    }
+}
+@keyframes hover-effect-white-login-button {
+    to{
+        font-size: 15px;
+        background-color: rgba(245, 245, 245, 0.973);
+    }
+}
+.hover-translate:hover{
+    animation: hover-translate 0.2s linear  1  forwards;
+
+}
+.header-right-div-white-login-button:hover{
+    animation: hover-effect-white-login-button 0.2s linear 1  forwards;
+}
+.hover-svg:hover{
+    cursor: pointer;
+}
+h3{
+    cursor: pointer;
+}

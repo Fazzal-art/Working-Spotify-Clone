@@ -1,0 +1,41 @@
+.my-playlist{
+    margin: 1.7rem 0.7rem 1.7rem 0.3rem;
+    background-color:rgb(33, 32, 32);
+    border-radius: 0.4rem;
+    font-size: 0.8rem;
+    padding: 10px;
+    width: 21.5vw;
+}
+.my-playlist h3{
+    font-size: 1rem;
+    margin-left: 10px;
+}
+.my-playlist ul li{
+    padding: 13px 0;
+    list-style: decimal;
+    margin-left: 1.1vw;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    gap: 14px;
+    border: 1px solid white;
+    margin: 12px 0;
+    padding: 13px;
+    border-radius: 5px;
+}
+/* .my-playlist ul li:hover{
+    text-decoration: underline;
+} */
+.info{
+    overflow-x: auto;
+}
+.info *{
+    padding: 8px 0;
+    word-wrap: break-word;
+}
+.play-now{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 0.6vw;
+}

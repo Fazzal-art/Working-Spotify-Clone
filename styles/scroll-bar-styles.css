@@ -1,0 +1,58 @@
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: #aca8a894;
+    background-clip: content-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: #aca8a8d1;
+}
+
+.info::-webkit-scrollbar:horizontal {
+    width: 10px;
+}
+
+
+/* .right::-webkit-scrollbar {
+    width: 10px;
+}
+
+.right::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.right::-webkit-scrollbar-thumb {
+    background-color: #aca8a894;
+    background-clip: content-box;
+}
+
+.right::-webkit-scrollbar-thumb:hover {
+    background-color: #aca8a8d1;
+} */
+
+
+
+
+/* .left-playlist-and-podcasts::-webkit-scrollbar {
+    width: 9px;
+}
+
+.left-playlist-and-podcasts::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.left-playlist-and-podcasts::-webkit-scrollbar-thumb {
+    background-color: #aca8a894;
+    background-clip: content-box;
+}
+
+.left-playlist-and-podcasts::-webkit-scrollbar-thumb:hover {
+    background-color: #aca8a8d1;
+} */

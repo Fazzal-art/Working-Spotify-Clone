@@ -1,0 +1,165 @@
+/* For header */
+@media (max-width:1090px) {
+    .header-right-div{
+        position: absolute;
+        right: -400%;
+        flex-direction: column;
+        row-gap: 30px;
+        background-color: black;
+    }
+    .header-search-span{
+        margin-left: 1.5rem;
+        width: 50vw;
+    }
+    .header-right-div-division-span{
+        display: none;
+    }
+    .header-right-div-hamburger{
+        display: block;
+    }
+    .close-right-div-hamburger{
+        display: block;
+    }
+    .songinfo{
+        width: auto;
+    }
+}
+
+@media (max-width:500px) {
+    .header{
+        padding: 0 0.1rem;
+    }
+    .img-logo{
+        padding: 0 0.5rem;
+    }
+    .header-search-span{
+        padding: 0 5px;
+        margin: 0 0.5rem;
+        height: 2rem;
+        width: 70vw;
+    }
+}
+
+
+
+/* For left div hamburger */
+@media (max-width: 1100px) {
+    .left {
+        position: absolute;
+        left: -100%;
+        z-index: 3;
+        transition: all 600ms;
+        width: 45vw;
+    }
+    .nav-button.left-button{
+        left: 1%;
+    }
+    .left .close {
+        display: block;
+        position: absolute;
+        right: 3vw;
+        top: 1vh;
+    }
+    .left .close img{
+        height: 30px;
+    }
+
+    .heading-of-playlists{
+        padding: 4vh 3vw 0 2vw ;
+    }
+
+    .left-playlist-and-podcasts>* {
+        width: 40vw;
+    }
+
+    .right {
+        width: 100vw;
+    }
+
+    .playbar {
+        width: 100vw;
+    }
+
+    .seekbar {
+        width: 98vw;
+    }
+
+    .hamburger {
+        margin: 2vh 0 0 1rem;
+        display: block;
+        cursor: pointer;
+    }
+    .right-all-three-divs{
+        margin-left: 0;
+        margin-right: 0;
+    }
+    .right-all-three-divs>*{
+        padding: 0;
+    }
+    .right-all-three-divs h3{
+        padding-left: 10px;
+    }
+    .playlists{
+        height: 15vh;
+    }
+}
+
+@media (max-width: 550px) {
+    .left{
+        width: 80vw;
+    }
+    .left-all-divs{
+        width: 70vw;
+    }
+}
+
+
+/* For playbar*/
+@media (max-width: 800px) {
+    .playbar{
+        height: 15vh;
+    }
+    .above-seekbar{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        row-gap: 0.4rem;
+        padding-bottom: 1rem;
+    }
+    .songinfo, #songtime, .volume{
+        width: auto;
+    }
+    .playbuttons{
+        padding-left: 8rem;
+        padding-top: 0.4rem;
+    }
+}
+
+
+/* For songtime width */
+@media (max-width: 1200px) {
+    .songtime{
+        width: 12vw;
+    }
+}
+
+
+/* For Footer */
+@media (max-width:690px) {
+    .main-right-div-footer{
+        padding: 5px;
+    }
+    .main-right-div-footer-content-and-icons{
+        column-gap: 2rem;
+    }
+    .main-right-div-footer-content{
+        column-gap: 3vw;
+        word-break: break-all;
+    }
+    .main-right-div-footer-social-links{
+        flex-direction: column;
+        row-gap: .7rem;
+    }
+}
+
+
